@@ -2462,5 +2462,19 @@
   "segment": "Aerospace & Defense",
   "dedupe": "la3981c-ucc-cft for the supply of underwater sound recording and ancil|education procurement service (eps)",
   "link": "https://ted.europa.eu/en/notice/-/detail/830693-2026"
+ },
+ "836733-2026": {
+  "id": "836733-2026",
+  "date": "2026-12-02",
+  "country": "Finland",
+  "category": "Surveying, hydrographic, oceanographic and hydrological instruments and appliances",
+  "title": "Purchase of a high-quality autonomous underwater vehicle (glider)",
+  "buyer": "University of Turku",
+  "deadline": "2026-12-29",
+  "relevance": "Medium",
+  "why": "System level: equipment built around piezo transducers – demand signal for OEM customers",
+  "segment": "Aerospace & Defense",
+  "dedupe": "purchase of a high-quality autonomous underwater vehicle (glider)|university of turku",
+  "link": "https://ted.europa.eu/en/notice/-/detail/836733-2026"
  }
 }

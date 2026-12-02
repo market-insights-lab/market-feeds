@@ -4200,5 +4200,16 @@
   "feed": "Feed 1",
   "relevance": "Low",
   "why": "General piezo valve prior art"
+ },
+ "RU492677525": {
+  "id": "RU492677525",
+  "title": "METHOD AND DEVICE FOR MECHANICAL DESTRUCTION AND ASPIRATION OF EYE LENS",
+  "link": "https://patentscope.wipo.int/search/en/detail.jsf?docId=RU492677525",
+  "abstract": "FIELD: medicine. SUBSTANCE: device is designed to remove the lens of the eye during eye surgery. Its key element is a tubular drill with aspiration and irrigation circuits. The front end of the drill is multifaceted, with chamfers and a cutting-impact belt, and may have a diamond coating. The drill's oscillations are created by a mechanism consisting of two cam washers with a three-zone profile. The type of movement depends on the gap between the washers: if it is small, there are combined oscillations; if it is medium, there are torsional oscillations; if it is large, there is idle movement. When the aspiration channel becomes blocked, the system automatically reduces the vacuum, disengages the cams and starts cleaning. The removal of destroyed masses is ensured by a screw aspiration pump, and the supply of solution is ensured by an irrigation valve. The device is available in two versions: with a cam mechanism for dense lenses and with a screw guide for less dense ones. Drives can be single-use with commutator motors or reusable with piezo or BLDC drives. The kit includes replaceable nozzles, a cartridge with two irrigation channels and a bipedal control system. EFFECT: increase in the efficiency of the destruction of the lens of the eye and the reliability of the removal of fragments, including in high-viscosity environments, the provision of two operating modes with one cam, selected automatically by a vacuum depending on the axial clearance between the drive washers: with a small clearance, the “torsion-return” mode is implemented, with a larger clearance - the “torsion-impact-return” mode, an expansion of the range of technical means for the destruction and removal of biological tissue, ensuring flexibility of production and commercialization, reducing the cost of a single-use version. 11 cl, 2 ex",
+  "date": "2026-11-16",
+  "applicant": "",
+  "feed": "Feed 1",
+  "relevance": "Low",
+  "why": "General piezo prior art"
  }
 }
