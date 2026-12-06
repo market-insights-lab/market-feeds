@@ -4211,5 +4211,16 @@
   "feed": "Feed 1",
   "relevance": "Low",
   "why": "General piezo prior art"
+ },
+ "KR470502280": {
+  "id": "KR470502280",
+  "title": "FLUID DELIVERY CONTROL DEVICE",
+  "link": "https://patentscope.wipo.int/search/en/detail.jsf?docId=KR470502280",
+  "abstract": "Disclosed is a fluid infusion device comprising: a housing; a first one-way valve coupled to a first end of the housing; a second one-way valve coupled to a second end of the housing; a fluid line connecting an outlet hole of the first one-way valve and an inlet hole of the second one-way valve; a piezo actuator; and a control part. A shape of the piezo actuator is changed so that the piezo actuator contacts the fluid line to change a volume of the fluid line, when the control part changes a voltage applied to the piezo actuator. And, the inlet hole of the first valve is configured to be connected to a first fluid delivery line configured to be connected to a fluid bag. And, the outlet hole of the second valve is configured to be connected to a second fluid delivery line configured to be connected to an infusion needle configured to penetrate into a patient. COPYRIGHT MOIP 2026",
+  "date": "2025-12-12",
+  "applicant": "SEO, HONG SEOG",
+  "feed": "Feed 1",
+  "relevance": "Medium",
+  "why": "About the piezo element/material itself"
  }
 }
