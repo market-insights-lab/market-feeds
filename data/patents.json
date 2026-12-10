@@ -4222,5 +4222,16 @@
   "feed": "Feed 1",
   "relevance": "Medium",
   "why": "About the piezo element/material itself"
+ },
+ "WO2026256345": {
+  "id": "WO2026256345",
+  "title": "MOLECULAR SELF-ASSEMBLY OF CARBON NANOSHEETS VIA AFM NANOPRINTER",
+  "link": "https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2026256345",
+  "abstract": "A solution-based technique is described for fabricating carbon nanosheets by sequentially assembling molecular-metal bilayers with a nanofluidic atomic-force-microscope (AFM) probe. A substrate is first coated with a self-assembled monolayer (SAM) of bifunctional organic molecules and immersed in a metal-ion solution. A multi-chamber AFM probe, equipped with piezo-actuated pressure control and an internal tethered-ball micro-valve, alternately dispenses precise aliquots of organic and metal-ion solutions through a cantilever nozzle to build additional molecular-metal SAM layers, yielding a multilayer SAM stack. A post-deposition stimulus, e.g., UV, heat or electric bias, converts the stack into a continuous carbon nanosheet that spans the substrate plane. The probe reservoir can house a plurality of fluids, and the tethered-ball valve automatically routes flow by switching position in response to chamber pressure differentials. An embedded controller monitors in-situ feedback, iterates dispensing until predefined thickness and lateral dimensions are reached, and then terminates the process to ensure dimensional fidelity.",
+  "date": "2026-12-10",
+  "applicant": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY; QATAR ENVIRONMENT AND ENERGEY RESEARCH INSTITUTE / HAMAD BIN KHALIFA UNIVERSITY",
+  "feed": "Feed 1",
+  "relevance": "Medium",
+  "why": "Target market"
  }
 }

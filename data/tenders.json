@@ -2476,5 +2476,19 @@
   "segment": "Aerospace & Defense",
   "dedupe": "purchase of a high-quality autonomous underwater vehicle (glider)|university of turku",
   "link": "https://ted.europa.eu/en/notice/-/detail/836733-2026"
+ },
+ "858828-2026": {
+  "id": "858828-2026",
+  "date": "2026-12-10",
+  "country": "Netherlands",
+  "category": "Sonars",
+  "title": "Towed Body & TB Tow Cable",
+  "buyer": "Ministerie van Defensie",
+  "deadline": "",
+  "relevance": "Medium",
+  "why": "System level: equipment built around piezo transducers – demand signal for OEM customers",
+  "segment": "Aerospace & Defense",
+  "dedupe": "towed body & tb tow cable|ministerie van defensie",
+  "link": "https://ted.europa.eu/en/notice/-/detail/858828-2026"
  }
 }
