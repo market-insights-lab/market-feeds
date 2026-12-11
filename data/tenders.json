@@ -2490,5 +2490,19 @@
   "segment": "Aerospace & Defense",
   "dedupe": "towed body & tb tow cable|ministerie van defensie",
   "link": "https://ted.europa.eu/en/notice/-/detail/858828-2026"
+ },
+ "863644-2026": {
+  "id": "863644-2026",
+  "date": "2026-12-11",
+  "country": "Netherlands",
+  "category": "Sonars",
+  "title": "Agreement for Supply of Spare Legacy Towed Array",
+  "buyer": "Ministerie van Defensie",
+  "deadline": "",
+  "relevance": "Medium",
+  "why": "System level: equipment built around piezo transducers – demand signal for OEM customers",
+  "segment": "Aerospace & Defense",
+  "dedupe": "agreement for supply of spare legacy towed array|ministerie van defensie",
+  "link": "https://ted.europa.eu/en/notice/-/detail/863644-2026"
  }
 }
