@@ -2504,5 +2504,19 @@
   "segment": "Aerospace & Defense",
   "dedupe": "agreement for supply of spare legacy towed array|ministerie van defensie",
   "link": "https://ted.europa.eu/en/notice/-/detail/863644-2026"
+ },
+ "864921-2026": {
+  "id": "864921-2026",
+  "date": "2026-12-14",
+  "country": "Spain",
+  "category": "Echo, ultrasound and doppler imaging equipment",
+  "title": "SCS-2027-87: Suministro de ecógrafos de anestesia, sonda de ecógrafo para coloproctología y equipo de litotricia para el bloque quirúrgico del Hospital Universitario Arnau de Vilanova",
+  "buyer": "Servei Català de la Salut (CatSalut)",
+  "deadline": "2027-01-20",
+  "relevance": "Medium",
+  "why": "System level: equipment built around piezo transducers – demand signal for OEM customers",
+  "segment": "Medical Technology",
+  "dedupe": "scs-2027-87: suministro de ecógrafos de anestesia, sonda de ecógrafo p|servei català de la salut (catsalut)",
+  "link": "https://ted.europa.eu/en/notice/-/detail/864921-2026"
  }
 }
